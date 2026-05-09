@@ -1,0 +1,10 @@
+duckdb==1.5.2
+fastapi==0.136.1
+joblib==1.5.3
+nba_api==1.11.4
+numpy==2.4.4
+pandas==3.0.2
+pydantic==2.13.4
+pyspark==3.5.0
+Requests==2.33.1
+scikit_learn==1.8.0
